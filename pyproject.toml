@@ -1,0 +1,14 @@
+[build-system]
+requires = []
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bogie-axle-grad"
+version = "0.1.0"
+description = "High-speed rail EMU bogie axle-box thermal gradient reduction and probe masking service"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

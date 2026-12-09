@@ -1,0 +1,2 @@
+# Zero third-party runtime dependencies.
+# Pure Python 3.11 standard library only.

@@ -1,0 +1,15 @@
+{
+  "initial_epoch": 1,
+  "ambient_offset_c": 2.5,
+  "temp_pivot_c": 42.0,
+  "scale_floor": 1e-6,
+  "clip_norm": 2.5,
+  "lr_base": 0.05,
+  "decay_rate": 0.02,
+  "l2_penalty": 0.001,
+  "spike_threshold": 6.5,
+  "glint_damping_floor": 0.15,
+  "cutoff_station_seq": 120,
+  "sentinel_temps": [-999.0, -273.15, 999.9],
+  "db_path": ":memory:"
+}
